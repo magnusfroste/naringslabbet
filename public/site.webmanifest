@@ -1,0 +1,29 @@
+{
+  "name": "Näringslabbet – kolhydrater, proteiner och fetter, kemi åk 7–9",
+  "short_name": "Näringslabbet",
+  "description": "Kolhydrater, proteiner och fetter i kemi åk 7–9: vilket näringsämne maten består av, vad det gör i kroppen och hur mycket energi det ger.",
+  "lang": "sv",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#FBF7EF",
+  "theme_color": "#FBF7EF",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
